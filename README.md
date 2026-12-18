@@ -1,14 +1,30 @@
-# Hi, I'm Soumyajit Maity 👋
+# Hi there, I'm Soumyajit Maity 👋
 
-### 🎓 Education
-- **College:** Bhawanipur Global Campus
-- **School:** Mugberia Gangadhar High School (H.S.)
-
-### 📊 Academic Performance
-| Qualification | Institution | Marks |
-| :--- | :--- | :--- |
-| **Class 12 (H.S.)** | Mugberia Gangadhar High School (H.S.) | 76% |
-| **Class 10 (Madhyamik)** | Mugberia Gangadhar High School (H.S.) | 78% |
+Welcome to my GitHub profile! I am currently pursuing a **BBA (General)** at **Bhawanipur Global Campus**.
 
 ---
-*Thanks for visiting my profile!*
+
+## 🎓 Education
+
+* **College:** Bhawanipur Global Campus
+  * **Department:** BBA (General)
+* **School:** Mugberia Gangadhar High School (H.S.)
+  * **Class 12 Marks:** 76%
+  * **Class 10 Marks:** 78%
+
+---
+
+## 📊 Quick Overview
+
+| Level | Institution | Stream / Result |
+| :--- | :--- | :--- |
+| **Undergraduate** | Bhawanipur Global Campus | BBA (General) |
+| **Higher Secondary (Class 12)** | Mugberia Gangadhar High School (H.S.) | 76% |
+| **Secondary (Class 10)** | Mugberia Gangadhar High School (H.S.) | 78% |
+
+---
+
+## 📫 Connect with Me
+
+* **Email:** [maityrony43@gmail.com]
+  

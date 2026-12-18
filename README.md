@@ -1,5 +1,5 @@
 
-# Hi, I'm Soumyajit
+# Hi, I'm Soumyajit Maity
 
 ### BBA General Student | Mugberia Gangadhar College
 
@@ -42,11 +42,8 @@ Mugberia Gangadhar High School (H.S.)
 
 Currently focused on my BBA journey, learning the fundamentals of business administration, exploring new ideas, and developing the skills required for future professional opportunities.
 
-## Connect With Me
 
-GitHub: [Your GitHub Profile](https://github.com/your-username)
 
----
 
 *Learning, Growing, and Building Towards the Future.*
 

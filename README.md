@@ -5,7 +5,7 @@
 
 ### BBA (General) 1st Year Student | Bhawanipur Global Campus
 
-[![Email](https://img.shields.io/badge/Email-maityrony43%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maityrony43@gmail.com)
+
 
 </div>
 

@@ -1,20 +1,20 @@
 
 # Hi, I'm Soumyajit Maity
 
-### BBA General Student | Mugberia Gangadhar College
+### BBA General Student | Bhawanipur Global Campus
 
 Welcome to my GitHub profile!
 
 ## About Me
 
-I am Soumyajit, a Bachelor of Business Administration (BBA) General student at Mugberia Gangadhar College (BGC), with a strong interest in business management, entrepreneurship, technology, and professional development.
+I am Soumyajit, a Bachelor of Business Administration (BBA) General student at BGC, with a strong interest in business management, entrepreneurship, technology, and professional development.
 
 I believe in continuous learning, developing new skills, and exploring opportunities that connect business knowledge with practical applications. I am currently building my academic foundation and working towards becoming a skilled business professional.
 
 ## Education
 
 **Bachelor of Business Administration (BBA General)**  
-Mugberia Gangadhar College (BGC)  
+Bhawanipur Global Campus (BGC)  
 2026 – 2030
 
 **Higher Secondary Education**  
